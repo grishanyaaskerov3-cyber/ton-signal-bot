@@ -1,244 +1,6 @@
 {
 "signals": [
 {
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "STON",
-"addr": "EQA2kCVNwVsil2EM2mB0SkXytxCqQjS4mttjDpnXmwG9T6bO",
-"p0": 0.4077,
-"score": 29.8,
-"b": "20-35",
-"v": "no",
-"p1": 0.4012,
-"p6": 0.4012,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.401,
-"closed": true
-},
-{
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "LABR",
-"addr": "EQDsjxmRt6uL0wc5PzEQDy-Q5wFOqV5ZP86l3Cy1mLjiqyJE",
-"p0": 0.0001315,
-"score": 26.1,
-"b": "20-35",
-"v": "no",
-"p1": 0.0001376,
-"p6": 0.0001376,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.0001418,
-"closed": true
-},
-{
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "REDO",
-"addr": "EQBZ_cafPyDr5KUTs0aNxh0ZTDhkpEZONmLJA2SNGlLm4Cko",
-"p0": 0.03805,
-"score": 25.4,
-"b": "20-35",
-"v": "no",
-"p1": 0.03727,
-"p6": 0.03727,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.03769,
-"closed": true
-},
-{
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "GROYP",
-"addr": "EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P",
-"p0": 0.0264,
-"score": 24.4,
-"b": "20-35",
-"v": "no",
-"p1": 0.02668,
-"p6": 0.02668,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.02435,
-"closed": true
-},
-{
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "SPYx",
-"addr": "EQB1fyBAA9qQDP6LEGaF3cbU-Xbr-p6ESBZGnqlHkHIHAJZv",
-"p0": 748.43,
-"score": 18.1,
-"b": "10-20",
-"v": "buy1",
-"p1": 738.14,
-"p6": 738.14,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 736.88,
-"closed": true
-},
-{
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "cbBTC",
-"addr": "EQDhyPzbIjJT_WnY3gGprjSYUK9fiGMjWMezxO8MZiUdfb_B",
-"p0": 61419.9,
-"score": 15.8,
-"b": "10-20",
-"v": "buy1",
-"p1": 60110.84,
-"p6": 60110.84,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 60125.83,
-"closed": true
-},
-{
-"t": "2026-11-27T13:42:16+00:00",
-"sym": "COCOON",
-"addr": "EQBiyZMUXvdnRYFUk3_R5uPdsR2ROI9mes_1S-jL1tIQDhDK",
-"p0": 0.0006372,
-"score": 14.5,
-"b": "10-20",
-"v": "no",
-"p1": 0.0006374,
-"p6": 0.0006374,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.0006183,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "REDO",
-"addr": "EQBZ_cafPyDr5KUTs0aNxh0ZTDhkpEZONmLJA2SNGlLm4Cko",
-"p0": 0.03727,
-"score": 35.8,
-"b": "35+",
-"v": "buy1",
-"max6": 0.03727,
-"min6": 0.03624,
-"p1": 0.03624,
-"p6": 0.03548,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.03711,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "AVTOP",
-"addr": "EQAhZDXKDDqF2bFuWAGly5FxfgVthjOKfvbyTfzTvK8yhIUb",
-"p0": 0.0006681,
-"score": 29.8,
-"b": "20-35",
-"v": "no",
-"max6": 0.0006681,
-"min6": 0.0006653,
-"p1": 0.0006653,
-"p6": 0.0006437,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.0006339,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "DUREV",
-"addr": "EQB02DJ0cdUD4iQDRbBv4aYG3htePHBRK1tGeRtCnatescK0",
-"p0": 0.003616,
-"score": 18.7,
-"b": "10-20",
-"v": "buy1",
-"max6": 0.003616,
-"min6": 0.003616,
-"p1": 0.003616,
-"p6": 0.003561,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.003485,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "NOT",
-"addr": "EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT",
-"p0": 0.0002979,
-"score": 18.6,
-"b": "10-20",
-"v": "buy1",
-"max6": 0.0002979,
-"min6": 0.0002978,
-"p1": 0.0002978,
-"p6": 0.0002912,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.0002861,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "FISH",
-"addr": "EQATcUc69sGSCCMSadsVUKdGwM1BMKS-HKCWGPk60xZGgwsK",
-"p0": 1.617e-09,
-"score": 13.8,
-"b": "10-20",
-"v": "buy1",
-"max6": 1.82e-09,
-"min6": 1.617e-09,
-"p1": 1.82e-09,
-"p6": 2.533e-09,
-"done6": true,
-"hit": true,
-"down": false,
-"p24": 2.801e-09,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "AFL",
-"addr": "EQBbkr-QWl8fsIgOZzTUmnI8vpRzzCr8O5vRRcvWgkeg_6Lm",
-"p0": 0.03273,
-"score": 8.8,
-"b": "<10",
-"v": "no",
-"max6": 0.03279,
-"min6": 0.03273,
-"p1": 0.03279,
-"p6": 0.03266,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.03288,
-"closed": true
-},
-{
-"t": "2026-11-27T22:37:01+00:00",
-"sym": "STON",
-"addr": "EQA2kCVNwVsil2EM2mB0SkXytxCqQjS4mttjDpnXmwG9T6bO",
-"p0": 0.4012,
-"score": 3.3,
-"b": "<10",
-"v": "no",
-"max6": 0.4019,
-"min6": 0.4012,
-"p1": 0.4019,
-"p6": 0.3999,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.402,
-"closed": true
-},
-{
 "t": "2026-11-28T04:12:15+00:00",
 "sym": "COCOON",
 "addr": "EQBiyZMUXvdnRYFUk3_R5uPdsR2ROI9mes_1S-jL1tIQDhDK",
@@ -680,7 +442,9 @@
 "p6": 0.007671,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.007723,
+"closed": true
 },
 {
 "t": "2026-11-29T10:54:21+00:00",
@@ -694,7 +458,9 @@
 "p6": 0.0004509,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.000677,
+"closed": true
 },
 {
 "t": "2026-11-29T10:54:21+00:00",
@@ -708,7 +474,9 @@
 "p6": 0.0008017,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.0007699,
+"closed": true
 },
 {
 "t": "2026-11-29T10:54:21+00:00",
@@ -722,7 +490,9 @@
 "p6": 5.93,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 13.54,
+"closed": true
 },
 {
 "t": "2026-11-29T10:54:21+00:00",
@@ -736,7 +506,9 @@
 "p6": 0.03745,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.03718,
+"closed": true
 },
 {
 "t": "2026-11-29T10:54:21+00:00",
@@ -750,7 +522,9 @@
 "p6": 0.0106,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.01041,
+"closed": true
 },
 {
 "t": "2026-11-29T10:54:21+00:00",
@@ -764,7 +538,9 @@
 "p6": 1655.37,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 1664.88,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -780,7 +556,9 @@
 "p6": 9.96,
 "done6": true,
 "hit": true,
-"down": false
+"down": false,
+"p24": 13.54,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -796,7 +574,9 @@
 "p6": 0.0008468,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.0008553,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -812,7 +592,9 @@
 "p6": 0.0004851,
 "done6": true,
 "hit": true,
-"down": false
+"down": false,
+"p24": 0.000677,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -828,7 +610,9 @@
 "p6": 60473.4,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 59330.81,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -844,7 +628,9 @@
 "p6": 0.0003324,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.0003297,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -860,7 +646,9 @@
 "p6": 0.003295,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.003444,
+"closed": true
 },
 {
 "t": "2026-11-29T19:06:38+00:00",
@@ -876,7 +664,9 @@
 "p6": 9.427e-06,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 9.872e-06,
+"closed": true
 },
 {
 "t": "2026-11-30T01:16:22+00:00",
@@ -983,7 +773,12 @@
 "p0": 0.00053,
 "score": 28.1,
 "b": "20-35",
-"v": "buy1"
+"v": "buy1",
+"p1": 0.000677,
+"p6": 0.000677,
+"done6": true,
+"hit": false,
+"down": false
 },
 {
 "t": "2026-11-30T10:29:29+00:00",
@@ -992,7 +787,12 @@
 "p0": 5.346e-05,
 "score": 26.6,
 "b": "20-35",
-"v": "buy1"
+"v": "buy1",
+"p1": 5.298e-05,
+"p6": 5.298e-05,
+"done6": true,
+"hit": false,
+"down": false
 },
 {
 "t": "2026-11-30T10:29:29+00:00",
@@ -1001,7 +801,12 @@
 "p0": 2.994e-09,
 "score": 9.4,
 "b": "<10",
-"v": "no"
+"v": "no",
+"p1": 2.81e-09,
+"p6": 2.81e-09,
+"done6": true,
+"hit": false,
+"down": false
 },
 {
 "t": "2026-11-30T10:29:29+00:00",
@@ -1010,7 +815,12 @@
 "p0": 0.001153,
 "score": 5.1,
 "b": "<10",
-"v": "no"
+"v": "no",
+"p1": 0.001186,
+"p6": 0.001186,
+"done6": true,
+"hit": false,
+"down": false
 },
 {
 "t": "2026-11-30T10:29:29+00:00",
@@ -1019,7 +829,12 @@
 "p0": 0.0001041,
 "score": 2.7,
 "b": "<10",
-"v": "no"
+"v": "no",
+"p1": 0.000103256365492528,
+"p6": 0.000103256365492528,
+"done6": true,
+"hit": false,
+"down": false
 },
 {
 "t": "2026-11-30T10:29:29+00:00",
@@ -1028,7 +843,12 @@
 "p0": 0.01042,
 "score": 1.9,
 "b": "<10",
-"v": "no"
+"v": "no",
+"p1": 0.01041,
+"p6": 0.01041,
+"done6": true,
+"hit": false,
+"down": false
 },
 {
 "t": "2026-11-30T10:29:29+00:00",
@@ -1037,12 +857,80 @@
 "p0": 0.02402,
 "score": -2.4,
 "b": "<10",
+"v": "no",
+"p1": 0.02371,
+"p6": 0.02371,
+"done6": true,
+"hit": false,
+"down": false
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "STON",
+"addr": "EQA2kCVNwVsil2EM2mB0SkXytxCqQjS4mttjDpnXmwG9T6bO",
+"p0": 0.3947,
+"score": 47.3,
+"b": "35+",
+"v": "buy1"
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "JETTON",
+"addr": "EQAQXlWJvGbbFfE8F3oS8s87lIgdovS455IsWFaRdmJetTon",
+"p0": 0.01305,
+"score": 22.9,
+"b": "20-35",
+"v": "buy1"
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "GRM",
+"addr": "EQC47093oX5Xhb0xuk2lCr2RhS8rj-vul61u4W2UH5ORmG_O",
+"p0": 0.0006732,
+"score": 22.7,
+"b": "20-35",
+"v": "buy1"
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "UTYA",
+"addr": "EQBaCgUwOoc6gHCNln_oJzb0mVs79YG7wYoavh-o1ItaneLA",
+"p0": 0.02739,
+"score": 21.4,
+"b": "20-35",
+"v": "buy1"
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "STORM",
+"addr": "EQBsosmcZrD6FHijA7qWGLw5wo_aH8UN435hi935jJ_STORM",
+"p0": 0.003231,
+"score": 16.7,
+"b": "10-20",
+"v": "buy1"
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "sTONks",
+"addr": "EQBng_Ux8DLKeaLZ4kN4eec-U-SJ1fMtYvqQANtL0oxKRQh_",
+"p0": 0.002939,
+"score": 16.4,
+"b": "10-20",
+"v": "no"
+},
+{
+"t": "2026-11-30T23:37:21+00:00",
+"sym": "LABR",
+"addr": "EQDsjxmRt6uL0wc5PzEQDy-Q5wFOqV5ZP86l3Cy1mLjiqyJE",
+"p0": 0.0001394,
+"score": 12.4,
+"b": "10-20",
 "v": "no"
 }
 ],
 "stats": {
 "20-35": {
-"n": 131,
+"n": 133,
 "hits": 5,
 "downs": 2
 },
@@ -1052,7 +940,7 @@
 "downs": 0
 },
 "<10": {
-"n": 91,
+"n": 96,
 "hits": 0,
 "downs": 0
 },
@@ -1063,5 +951,5 @@
 }
 },
 "keepalive_day": "2026-11-30",
-"last_run": "2026-11-30T10:29:29+00:00"
+"last_run": "2026-11-30T23:37:21+00:00"
 }
