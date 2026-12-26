@@ -1,132 +1,6 @@
 {
 "signals": [
 {
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "FRT",
-"addr": "EQA1EIDrR33zgL21rwDIfGo7h4ETWieentUvg7jIT-3aP5GG",
-"p0": 1.089,
-"score": 44.5,
-"b": "35+",
-"v": "no",
-"max6": 1.089,
-"min6": 1.045,
-"p1": 1.045,
-"p6": 1.053,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 1.076,
-"closed": true
-},
-{
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "GRM",
-"addr": "EQC47093oX5Xhb0xuk2lCr2RhS8rj-vul61u4W2UH5ORmG_O",
-"p0": 0.000489,
-"score": 30.3,
-"b": "20-35",
-"v": "no",
-"max6": 0.0004918,
-"min6": 0.000489,
-"p1": 0.0004918,
-"p6": 0.000488,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.0004807,
-"closed": true
-},
-{
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "ATF",
-"addr": "EQANcW45W0Tp91bzvHayaPO6-6hf1Lm4XlWZ4rN6L5ofPWdb",
-"p0": 0.0001719,
-"score": 24.4,
-"b": "20-35",
-"v": "no",
-"max6": 0.0001737,
-"min6": 0.0001719,
-"p1": 0.0001737,
-"p6": 0.0001751,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.0001687,
-"closed": true
-},
-{
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "LAMBO",
-"addr": "EQDE1iPrP80L17RzkH3YluXsEcn5i-bPFfue259uMKKFE3h0",
-"p0": 0.0001467,
-"score": 18.6,
-"b": "10-20",
-"v": "no",
-"max6": 0.0001533,
-"min6": 0.0001467,
-"p1": 0.0001533,
-"p6": 0.0001533,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.000146995474385954,
-"closed": true
-},
-{
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "VICX",
-"addr": "EQDjplkzqXteTgrRYt7XtvXxoT-csLxhKtCbsGZmDAtmD4Ya",
-"p0": 0.0002509,
-"score": 15.3,
-"b": "10-20",
-"v": "no",
-"max6": 0.0002528,
-"min6": 0.0002509,
-"p1": 0.0002528,
-"p6": 0.00025,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.000222,
-"closed": true
-},
-{
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "MY",
-"addr": "EQCFVNlRb-NHHDQfv3Q9xvDXBLJlay855_xREsq5ZDX6KN-w",
-"p0": 0.021,
-"score": 15.0,
-"b": "10-20",
-"v": "buy1",
-"max6": 0.02105,
-"min6": 0.021,
-"p1": 0.02105,
-"p6": 0.02133,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.02171,
-"closed": true
-},
-{
-"t": "2026-12-23T16:27:32+00:00",
-"sym": "GROYP",
-"addr": "EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P",
-"p0": 0.01652,
-"score": 9.9,
-"b": "<10",
-"v": "no",
-"max6": 0.01687,
-"min6": 0.01652,
-"p1": 0.01687,
-"p6": 0.01631,
-"done6": true,
-"hit": false,
-"down": false,
-"p24": 0.01546,
-"closed": true
-},
-{
 "t": "2026-12-23T21:28:30+00:00",
 "sym": "ANON",
 "addr": "EQDv-yr41_CZ2urg2gfegVfa44PDPjIK9F-MilEDKDUIhlwZ",
@@ -846,7 +720,9 @@
 "p6": 1.922e-09,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 1.888e-09,
+"closed": true
 },
 {
 "t": "2026-12-25T16:25:56+00:00",
@@ -862,7 +738,9 @@
 "p6": 1.088,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 1.084,
+"closed": true
 },
 {
 "t": "2026-12-25T16:25:56+00:00",
@@ -878,7 +756,9 @@
 "p6": 0.0001521,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.0001575,
+"closed": true
 },
 {
 "t": "2026-12-25T16:25:56+00:00",
@@ -894,7 +774,9 @@
 "p6": 3651.28,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 3663.65,
+"closed": true
 },
 {
 "t": "2026-12-25T16:25:56+00:00",
@@ -910,7 +792,9 @@
 "p6": 0.05343,
 "done6": true,
 "hit": false,
-"down": true
+"down": true,
+"p24": 0.04806,
+"closed": true
 },
 {
 "t": "2026-12-25T16:25:56+00:00",
@@ -926,7 +810,9 @@
 "p6": 3.347e-05,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 3.278e-05,
+"closed": true
 },
 {
 "t": "2026-12-25T16:25:56+00:00",
@@ -942,7 +828,9 @@
 "p6": 0.00212,
 "done6": true,
 "hit": false,
-"down": false
+"down": false,
+"p24": 0.002138,
+"closed": true
 },
 {
 "t": "2026-12-25T21:29:38+00:00",
@@ -1241,7 +1129,10 @@
 "p0": 0.0001568,
 "score": 53.0,
 "b": "35+",
-"v": "no"
+"v": "no",
+"max6": 0.0001575,
+"min6": 0.0001568,
+"p1": 0.0001575
 },
 {
 "t": "2026-12-26T14:49:27+00:00",
@@ -1250,7 +1141,10 @@
 "p0": 0.01862,
 "score": 20.2,
 "b": "20-35",
-"v": "buy1"
+"v": "buy1",
+"max6": 0.02051,
+"min6": 0.01862,
+"p1": 0.02051
 },
 {
 "t": "2026-12-26T14:49:27+00:00",
@@ -1259,7 +1153,10 @@
 "p0": 4.068e-05,
 "score": 17.9,
 "b": "10-20",
-"v": "buy1"
+"v": "buy1",
+"max6": 4.068e-05,
+"min6": 4.051e-05,
+"p1": 4.051e-05
 },
 {
 "t": "2026-12-26T14:49:27+00:00",
@@ -1268,7 +1165,10 @@
 "p0": 0.002662,
 "score": 12.8,
 "b": "10-20",
-"v": "buy1"
+"v": "buy1",
+"max6": 0.00268,
+"min6": 0.002662,
+"p1": 0.00268
 },
 {
 "t": "2026-12-26T14:49:27+00:00",
@@ -1277,7 +1177,10 @@
 "p0": 8.448e-05,
 "score": 11.7,
 "b": "10-20",
-"v": "no"
+"v": "no",
+"max6": 8.448e-05,
+"min6": 8.281e-05,
+"p1": 8.281e-05
 },
 {
 "t": "2026-12-26T14:49:27+00:00",
@@ -1286,7 +1189,10 @@
 "p0": 0.0009374,
 "score": 5.8,
 "b": "<10",
-"v": "no"
+"v": "no",
+"max6": 0.0009632,
+"min6": 0.0009374,
+"p1": 0.0009632
 },
 {
 "t": "2026-12-26T14:49:27+00:00",
@@ -1294,6 +1200,63 @@
 "addr": "EQANcW45W0Tp91bzvHayaPO6-6hf1Lm4XlWZ4rN6L5ofPWdb",
 "p0": 0.0001738,
 "score": 2.2,
+"b": "<10",
+"v": "no",
+"max6": 0.0001738,
+"min6": 0.0001694,
+"p1": 0.0001694
+},
+{
+"t": "2026-12-26T19:21:12+00:00",
+"sym": "YODA",
+"addr": "EQC7vuKEYLdC72YhUWt3AUVA-Oi66Q1DxTHXH7r6pXaV50j7",
+"p0": 0.0003775,
+"score": 30.9,
+"b": "20-35",
+"v": "no"
+},
+{
+"t": "2026-12-26T19:21:12+00:00",
+"sym": "DRAM",
+"addr": "EQAmWEVr6CDqlGmZ6FTaU-xn8urxkTwrKAcvxUt-Gbr5yEDj",
+"p0": 0.0004451,
+"score": 24.0,
+"b": "20-35",
+"v": "no"
+},
+{
+"t": "2026-12-26T19:21:12+00:00",
+"sym": "ANON",
+"addr": "EQDv-yr41_CZ2urg2gfegVfa44PDPjIK9F-MilEDKDUIhlwZ",
+"p0": 0.0002392,
+"score": 22.2,
+"b": "20-35",
+"v": "buy1"
+},
+{
+"t": "2026-12-26T19:21:12+00:00",
+"sym": "UTYA",
+"addr": "EQBaCgUwOoc6gHCNln_oJzb0mVs79YG7wYoavh-o1ItaneLA",
+"p0": 0.01603,
+"score": 19.1,
+"b": "10-20",
+"v": "buy1"
+},
+{
+"t": "2026-12-26T19:21:12+00:00",
+"sym": "POK",
+"addr": "EQBp6FAkDdHD_lLKUBI-J-Et5zQeyJlixc6f3iKHBie85Fd-",
+"p0": 7.691e-05,
+"score": 12.4,
+"b": "10-20",
+"v": "no"
+},
+{
+"t": "2026-12-26T19:21:12+00:00",
+"sym": "FISH",
+"addr": "EQATcUc69sGSCCMSadsVUKdGwM1BMKS-HKCWGPk60xZGgwsK",
+"p0": 1.888e-09,
+"score": 8.4,
 "b": "<10",
 "v": "no"
 }
@@ -1321,5 +1284,5 @@
 }
 },
 "keepalive_day": "2026-12-26",
-"last_run": "2026-12-26T14:49:27+00:00"
+"last_run": "2026-12-26T19:21:12+00:00"
 }
